@@ -43,11 +43,11 @@
         "rosdistro": "rosdistro"
       },
       "locked": {
-        "lastModified": 1794724725,
-        "narHash": "sha256-fhAjPTP539OBUi+iyyHP6LImUfboXpyD5cpuAEIfZZM=",
+        "lastModified": 1795707468,
+        "narHash": "sha256-jUpMh7DBeTvNeog+5U0weIPmfTuoiC0+81QTGVPrlwc=",
         "owner": "lopsided98",
         "repo": "nix-ros-overlay",
-        "rev": "9a7c8789c4c7a617a9bad25133f12fe383e6b176",
+        "rev": "c1b3e6b7f2146af98748735d263f5bf584275461",
         "type": "github"
       },
       "original": {
