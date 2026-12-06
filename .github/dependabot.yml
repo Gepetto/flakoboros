@@ -9,4 +9,6 @@ updates:
     schedule:
       interval: "weekly"
     ignore:
-      - dependency-name: "nixpkgs" # need to follow nix-ros-overlay
+      # need to follow nix-ros-overlay
+      - dependency-name: "nixpkgs"
+      - dependency-name: "rosdistro"
