@@ -120,7 +120,7 @@ If you have ROS packages, the `default` package and devShell will use a default 
 
 - `nix build .#ros-humble`
 - `nix shell .#ros-jazzy`
-- `nix develop .#ros-kilted`
+- `nix develop .#ros-lyrical`
 - `nix run .#ros-rolling`
 
 Also, standard ROS tools like colcon and ros2cli will be included.

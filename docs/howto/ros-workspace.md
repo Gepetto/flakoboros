@@ -68,7 +68,7 @@ Now you can create a `flake.nix`:
     inputs.gepetto.lib.mkFlakoboros inputs (
       { lib, ... }:
       {
-        rosDistros = [ # We don't have kilted/rolling on those packages yet
+        rosDistros = [ # We don't have lyrical/rolling on those packages yet
           "humble"
           "jazzy"
         ];

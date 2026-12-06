@@ -14,8 +14,6 @@ rec {
       "fortress"
     else if distro == "jazzy" then
       "harmonic"
-    else if distro == "kilted" then
-      "ionic"
     else if distro == "lyrical" then
       "jetty"
     else if distro == "rolling" then
@@ -26,12 +24,7 @@ rec {
   /**
     mapping of recommended Qt per ROS distro
   */
-  ros2qt =
-    distro:
-    if (distro == "alum" || distro == "humble" || distro == "jazzy" || distro == "kilted") then
-      "5"
-    else
-      "6";
+  ros2qt = distro: if (distro == "alum" || distro == "humble" || distro == "jazzy") then "5" else "6";
 
   /**
     Qt helpers
