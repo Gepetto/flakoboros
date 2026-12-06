@@ -194,7 +194,6 @@
     default = [
       "humble"
       "jazzy"
-      "kilted"
       "lyrical"
       "rolling"
     ];
