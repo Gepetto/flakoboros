@@ -12,3 +12,7 @@ updates:
       # need to follow nix-ros-overlay
       - dependency-name: "nixpkgs"
       - dependency-name: "rosdistro"
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
