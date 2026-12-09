@@ -4,6 +4,7 @@
 
   mkQtHelpers,
   ros2qt,
+  rosWrapperArgs,
   rosShellHook,
   getRosBasePackages,
   ...
@@ -91,7 +92,7 @@ rec {
         ++ lib.attrVals cfg.extraRosPackages pkgs.rosPackages.${distro}
         ++ lib.optionals cfg.enableQt qtHelpers.env
       );
-      wrapPrograms = false;
+      postBuild = rosWrapperArgs pkgs distro cfg;
     };
 
   /**
@@ -118,7 +119,7 @@ rec {
         ++ getRosBasePackages pkgs distro
         ++ lib.optionals cfg.enableQt qtHelpers.env
       );
-      wrapPrograms = false;
+      postBuild = rosWrapperArgs pkgs distro cfg;
     };
 
   /**
@@ -145,7 +146,7 @@ rec {
         ++ getRosBasePackages pkgs distro
         ++ lib.optionals cfg.enableQt qtHelpers.env
       );
-      wrapPrograms = false;
+      postBuild = rosWrapperArgs pkgs distro cfg;
     };
 
   /**
