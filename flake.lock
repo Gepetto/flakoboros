@@ -43,11 +43,11 @@
         "rosdistro": "rosdistro"
       },
       "locked": {
-        "lastModified": 1796624018,
-        "narHash": "sha256-KGnGAKokI9itcNeC9QEkAXk3SHNt+775MuNb/RsgW3A=",
+        "lastModified": 1797152935,
+        "narHash": "sha256-xzNTblYipWGmLd2aZqUCjBCTVEjGWSMQWCi3xFkHJ8g=",
         "owner": "lopsided98",
         "repo": "nix-ros-overlay",
-        "rev": "7e403ebbfbec8ca4fe4a4c1e38515bac65e7c8e1",
+        "rev": "34d7b62a0437c87a41a2f34204d810b434fe0a4e",
         "type": "github"
       },
       "original": {
@@ -107,11 +107,11 @@
     "rosdistro": {
       "flake": false,
       "locked": {
-        "lastModified": 1795810747,
-        "narHash": "sha256-aQPX3SQWM5CCxrZDM/3hI0tGJv3y/OLKshrBuVKJPMw=",
+        "lastModified": 1796720596,
+        "narHash": "sha256-GkKd8K8q43HAZO3llWNUQtwCz2Vpdk6MznDUa+sGokw=",
         "owner": "ros",
         "repo": "rosdistro",
-        "rev": "24566a09de520f71a896380a2b0789d50123c547",
+        "rev": "7ff1406ef46da50e98ab4fa70c7d23a34dc0c0f6",
         "type": "github"
       },
       "original": {
